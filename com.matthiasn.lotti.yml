@@ -131,7 +131,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/matthiasn/lotti
-        commit: d7081e973dc7dd5db0db46b3bb5b50e5164976a2
+        commit: 361973a934f7632f822a5924631a37d2d9ff999b
         disable-lfs: true
       - type: script
         dest-filename: lotti-wrapper.sh
@@ -142,4 +142,4 @@ modules:
       - generated/sources/pubspec.json
     modules:
       - generated/modules/rustup-1.91.1.json
-      - generated/modules/flutter-sdk-3.47.9.json
+      - generated/modules/flutter-sdk-3.50.1.json
