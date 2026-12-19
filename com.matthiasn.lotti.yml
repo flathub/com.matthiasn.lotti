@@ -131,7 +131,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/matthiasn/lotti
-        commit: 9078d39a0013c09caa63f2f1f1661b0a9b6d2f3f
+        commit: 81590c33d82a80b1547a0922e17a9a0e0336e1f5
         disable-lfs: true
       - type: script
         dest-filename: lotti-wrapper.sh
