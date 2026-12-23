@@ -268,6 +268,20 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
+        "url": "https://pub.dev/api/archives/brotli_fast-1.0.0.tar.gz",
+        "sha256": "1acc8f2170c4582bd7dc475f2ff5a19971866915e26e5bb2f1318833897dd8fc",
+        "strip-components": 0,
+        "dest": ".pub-cache/hosted/pub.dev/brotli_fast-1.0.0"
+    },
+    {
+        "type": "inline",
+        "contents": "1acc8f2170c4582bd7dc475f2ff5a19971866915e26e5bb2f1318833897dd8fc",
+        "dest": ".pub-cache/hosted-hashes/pub.dev",
+        "dest-filename": "brotli_fast-1.0.0.sha256"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
         "url": "https://pub.dev/api/archives/build-5.0.0.tar.gz",
         "sha256": "50df3d1558953a0d936401c1687cc41dbc039f9132f538c7bcb2aac2a580ae7f",
         "strip-components": 0,
@@ -912,6 +926,20 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
+        "url": "https://pub.dev/api/archives/data_assets-0.20.0.tar.gz",
+        "sha256": "8bfdbf25ec8a0f4b5a3c993042c4ab9996ba354f0b03d40f4e360f3730d71cae",
+        "strip-components": 0,
+        "dest": ".pub-cache/hosted/pub.dev/data_assets-0.20.0"
+    },
+    {
+        "type": "inline",
+        "contents": "8bfdbf25ec8a0f4b5a3c993042c4ab9996ba354f0b03d40f4e360f3730d71cae",
+        "dest": ".pub-cache/hosted-hashes/pub.dev",
+        "dest-filename": "data_assets-0.20.0.sha256"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
         "url": "https://pub.dev/api/archives/dbus-0.8.1.tar.gz",
         "sha256": "fe6b46eae35441227e9e750656d06a4f40c230fe96e4390da7d7ebc69a60f0b3",
         "strip-components": 0,
@@ -1513,6 +1541,20 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
+        "url": "https://pub.dev/api/archives/flutter_gpu_shaders-0.5.3.tar.gz",
+        "sha256": "7f01082ae88cd5eda3e3aa65335129c8c8838513d35788c229289e87e452c0c1",
+        "strip-components": 0,
+        "dest": ".pub-cache/hosted/pub.dev/flutter_gpu_shaders-0.5.3"
+    },
+    {
+        "type": "inline",
+        "contents": "7f01082ae88cd5eda3e3aa65335129c8c8838513d35788c229289e87e452c0c1",
+        "dest": ".pub-cache/hosted-hashes/pub.dev",
+        "dest-filename": "flutter_gpu_shaders-0.5.3.sha256"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
         "url": "https://pub.dev/api/archives/flutter_image_compress-2.5.1.tar.gz",
         "sha256": "98a48c05a7add6869c6838270e862124a4d571f9dd5d0cf209ed03a71b20ea84",
         "strip-components": 0,
@@ -1886,6 +1928,20 @@
         "contents": "ec69331e2335ab4d456c0a9fc700892c2c85b72b9c0cb39df3ecfe8833d5d5c8",
         "dest": ".pub-cache/hosted-hashes/pub.dev",
         "dest-filename": "flutter_rust_bridge-2.13.0.sha256"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://pub.dev/api/archives/flutter_scene-0.25.1.tar.gz",
+        "sha256": "193e49cd4e1b0c253813f52cf0f26e017c8a5b68b2f9b3c11dc6c3b92266010e",
+        "strip-components": 0,
+        "dest": ".pub-cache/hosted/pub.dev/flutter_scene-0.25.1"
+    },
+    {
+        "type": "inline",
+        "contents": "193e49cd4e1b0c253813f52cf0f26e017c8a5b68b2f9b3c11dc6c3b92266010e",
+        "dest": ".pub-cache/hosted-hashes/pub.dev",
+        "dest-filename": "flutter_scene-0.25.1.sha256"
     },
     {
         "type": "archive",
@@ -4073,6 +4129,62 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
+        "url": "https://pub.dev/api/archives/scene-0.5.0.tar.gz",
+        "sha256": "d32dcaf08e6f37043cf18176a139fe8f19c02fe288747d04caaf5e1ba43acf74",
+        "strip-components": 0,
+        "dest": ".pub-cache/hosted/pub.dev/scene-0.5.0"
+    },
+    {
+        "type": "inline",
+        "contents": "d32dcaf08e6f37043cf18176a139fe8f19c02fe288747d04caaf5e1ba43acf74",
+        "dest": ".pub-cache/hosted-hashes/pub.dev",
+        "dest-filename": "scene-0.5.0.sha256"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://pub.dev/api/archives/scene3d-0.25.0.tar.gz",
+        "sha256": "358a720aad3960eabe18959f3185249ab458078c68b737e1f686c12c1ede4fb8",
+        "strip-components": 0,
+        "dest": ".pub-cache/hosted/pub.dev/scene3d-0.25.0"
+    },
+    {
+        "type": "inline",
+        "contents": "358a720aad3960eabe18959f3185249ab458078c68b737e1f686c12c1ede4fb8",
+        "dest": ".pub-cache/hosted-hashes/pub.dev",
+        "dest-filename": "scene3d-0.25.0.sha256"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://pub.dev/api/archives/scene_core-0.25.0.tar.gz",
+        "sha256": "87c2e93cd1c5ec522740299d813172992e2d3c7c350bc0e8313e429be7583b4a",
+        "strip-components": 0,
+        "dest": ".pub-cache/hosted/pub.dev/scene_core-0.25.0"
+    },
+    {
+        "type": "inline",
+        "contents": "87c2e93cd1c5ec522740299d813172992e2d3c7c350bc0e8313e429be7583b4a",
+        "dest": ".pub-cache/hosted-hashes/pub.dev",
+        "dest-filename": "scene_core-0.25.0.sha256"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://pub.dev/api/archives/scene_text-0.1.0.tar.gz",
+        "sha256": "78e1b5233c3a2621c4b2bf945d303f10cd13ee359733b6a6744251d46ad650e5",
+        "strip-components": 0,
+        "dest": ".pub-cache/hosted/pub.dev/scene_text-0.1.0"
+    },
+    {
+        "type": "inline",
+        "contents": "78e1b5233c3a2621c4b2bf945d303f10cd13ee359733b6a6744251d46ad650e5",
+        "dest": ".pub-cache/hosted-hashes/pub.dev",
+        "dest-filename": "scene_text-0.1.0.sha256"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
         "url": "https://pub.dev/api/archives/scope-5.1.0.tar.gz",
         "sha256": "0b056e5b64ca16a2db9e1eb35cf7fd05a9e99a6b15140f82bfa651d081e4819b",
         "strip-components": 0,
@@ -5931,20 +6043,6 @@
         "contents": "82ade9fc4273f29ed673e33166944465225b4f7fc5d4aaef48605cc751c18fc1",
         "dest": ".pub-cache/hosted-hashes/pub.dev",
         "dest-filename": "dart_style-3.1.13.sha256"
-    },
-    {
-        "type": "archive",
-        "archive-type": "tar-gzip",
-        "url": "https://pub.dev/api/archives/data_assets-0.20.0.tar.gz",
-        "sha256": "8bfdbf25ec8a0f4b5a3c993042c4ab9996ba354f0b03d40f4e360f3730d71cae",
-        "strip-components": 0,
-        "dest": ".pub-cache/hosted/pub.dev/data_assets-0.20.0"
-    },
-    {
-        "type": "inline",
-        "contents": "8bfdbf25ec8a0f4b5a3c993042c4ab9996ba354f0b03d40f4e360f3730d71cae",
-        "dest": ".pub-cache/hosted-hashes/pub.dev",
-        "dest-filename": "data_assets-0.20.0.sha256"
     },
     {
         "type": "archive",
