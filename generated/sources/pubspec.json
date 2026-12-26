@@ -380,48 +380,6 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://pub.dev/api/archives/cached_network_image-4.1.1.tar.gz",
-        "sha256": "0becf4bda824759d5e1a0b3b6a7cdd5e195fa22ddd44a0ec4aa6665059f5928c",
-        "strip-components": 0,
-        "dest": ".pub-cache/hosted/pub.dev/cached_network_image-4.1.1"
-    },
-    {
-        "type": "inline",
-        "contents": "0becf4bda824759d5e1a0b3b6a7cdd5e195fa22ddd44a0ec4aa6665059f5928c",
-        "dest": ".pub-cache/hosted-hashes/pub.dev",
-        "dest-filename": "cached_network_image-4.1.1.sha256"
-    },
-    {
-        "type": "archive",
-        "archive-type": "tar-gzip",
-        "url": "https://pub.dev/api/archives/cached_network_image_platform_interface-5.0.4.tar.gz",
-        "sha256": "fc48eb93237498afdb88fb2273867e32ec27b01c365e5a19ccc0de5bb11dbccb",
-        "strip-components": 0,
-        "dest": ".pub-cache/hosted/pub.dev/cached_network_image_platform_interface-5.0.4"
-    },
-    {
-        "type": "inline",
-        "contents": "fc48eb93237498afdb88fb2273867e32ec27b01c365e5a19ccc0de5bb11dbccb",
-        "dest": ".pub-cache/hosted-hashes/pub.dev",
-        "dest-filename": "cached_network_image_platform_interface-5.0.4.sha256"
-    },
-    {
-        "type": "archive",
-        "archive-type": "tar-gzip",
-        "url": "https://pub.dev/api/archives/cached_network_image_web-2.0.5.tar.gz",
-        "sha256": "f75209409e5a723054e5769e49df86f4f1e5c03eaf94aac69ccddfa00373380d",
-        "strip-components": 0,
-        "dest": ".pub-cache/hosted/pub.dev/cached_network_image_web-2.0.5"
-    },
-    {
-        "type": "inline",
-        "contents": "f75209409e5a723054e5769e49df86f4f1e5c03eaf94aac69ccddfa00373380d",
-        "dest": ".pub-cache/hosted-hashes/pub.dev",
-        "dest-filename": "cached_network_image_web-2.0.5.sha256"
-    },
-    {
-        "type": "archive",
-        "archive-type": "tar-gzip",
         "url": "https://pub.dev/api/archives/camera-0.12.2.tar.gz",
         "sha256": "4a0863bc142f6fbfdca19161205574fd8a8f00d4753b48d214c4dfbdcc534c51",
         "strip-components": 0,
@@ -3216,20 +3174,6 @@
         "contents": "c965d264fd4b0b4dd402dce9d049b70656bf98d3ca108b9bc55d2544ceadbe5e",
         "dest": ".pub-cache/hosted-hashes/pub.dev",
         "dest-filename": "objective_c-9.6.4.sha256"
-    },
-    {
-        "type": "archive",
-        "archive-type": "tar-gzip",
-        "url": "https://pub.dev/api/archives/octo_image-2.3.0.tar.gz",
-        "sha256": "f585f78854a4f4fba325d7647591a2202c6fd2c005e96ed9fd4d3c8b49cb7452",
-        "strip-components": 0,
-        "dest": ".pub-cache/hosted/pub.dev/octo_image-2.3.0"
-    },
-    {
-        "type": "inline",
-        "contents": "f585f78854a4f4fba325d7647591a2202c6fd2c005e96ed9fd4d3c8b49cb7452",
-        "dest": ".pub-cache/hosted-hashes/pub.dev",
-        "dest-filename": "octo_image-2.3.0.sha256"
     },
     {
         "type": "archive",
