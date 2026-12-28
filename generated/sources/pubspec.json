@@ -2898,44 +2898,30 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://pub.dev/api/archives/media_kit_libs_android_audio-1.3.8.tar.gz",
-        "sha256": "8f8f9759e537e12d66f08bc4d5279eb1bb21a0ccc519ff3442c68a9f3b6dd68b",
+        "url": "https://pub.dev/api/archives/media_kit_libs_android_video-1.3.8.tar.gz",
+        "sha256": "3f6274e5ab2de512c286a25c327288601ee445ed8ac319e0ef0b66148bd8f76c",
         "strip-components": 0,
-        "dest": ".pub-cache/hosted/pub.dev/media_kit_libs_android_audio-1.3.8"
+        "dest": ".pub-cache/hosted/pub.dev/media_kit_libs_android_video-1.3.8"
     },
     {
         "type": "inline",
-        "contents": "8f8f9759e537e12d66f08bc4d5279eb1bb21a0ccc519ff3442c68a9f3b6dd68b",
+        "contents": "3f6274e5ab2de512c286a25c327288601ee445ed8ac319e0ef0b66148bd8f76c",
         "dest": ".pub-cache/hosted-hashes/pub.dev",
-        "dest-filename": "media_kit_libs_android_audio-1.3.8.sha256"
+        "dest-filename": "media_kit_libs_android_video-1.3.8.sha256"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://pub.dev/api/archives/media_kit_libs_audio-1.0.7.tar.gz",
-        "sha256": "81bf506c234e81e3ec536ba72f8f700a928543c14c345220210cae0411636316",
+        "url": "https://pub.dev/api/archives/media_kit_libs_ios_video-1.1.4.tar.gz",
+        "sha256": "b5382994eb37a4564c368386c154ad70ba0cc78dacdd3fb0cd9f30db6d837991",
         "strip-components": 0,
-        "dest": ".pub-cache/hosted/pub.dev/media_kit_libs_audio-1.0.7"
+        "dest": ".pub-cache/hosted/pub.dev/media_kit_libs_ios_video-1.1.4"
     },
     {
         "type": "inline",
-        "contents": "81bf506c234e81e3ec536ba72f8f700a928543c14c345220210cae0411636316",
+        "contents": "b5382994eb37a4564c368386c154ad70ba0cc78dacdd3fb0cd9f30db6d837991",
         "dest": ".pub-cache/hosted-hashes/pub.dev",
-        "dest-filename": "media_kit_libs_audio-1.0.7.sha256"
-    },
-    {
-        "type": "archive",
-        "archive-type": "tar-gzip",
-        "url": "https://pub.dev/api/archives/media_kit_libs_ios_audio-1.1.4.tar.gz",
-        "sha256": "78ccf04e27d6b4ba00a355578ccb39b772f00d48269a6ac3db076edf2d51934f",
-        "strip-components": 0,
-        "dest": ".pub-cache/hosted/pub.dev/media_kit_libs_ios_audio-1.1.4"
-    },
-    {
-        "type": "inline",
-        "contents": "78ccf04e27d6b4ba00a355578ccb39b772f00d48269a6ac3db076edf2d51934f",
-        "dest": ".pub-cache/hosted-hashes/pub.dev",
-        "dest-filename": "media_kit_libs_ios_audio-1.1.4.sha256"
+        "dest-filename": "media_kit_libs_ios_video-1.1.4.sha256"
     },
     {
         "type": "archive",
@@ -2954,30 +2940,58 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://pub.dev/api/archives/media_kit_libs_macos_audio-1.1.4.tar.gz",
-        "sha256": "3be21844df98f286de32808592835073cdef2c1a10078bac135da790badca950",
+        "url": "https://pub.dev/api/archives/media_kit_libs_macos_video-1.1.4.tar.gz",
+        "sha256": "f26aa1452b665df288e360393758f84b911f70ffb3878032e1aabba23aa1032d",
         "strip-components": 0,
-        "dest": ".pub-cache/hosted/pub.dev/media_kit_libs_macos_audio-1.1.4"
+        "dest": ".pub-cache/hosted/pub.dev/media_kit_libs_macos_video-1.1.4"
     },
     {
         "type": "inline",
-        "contents": "3be21844df98f286de32808592835073cdef2c1a10078bac135da790badca950",
+        "contents": "f26aa1452b665df288e360393758f84b911f70ffb3878032e1aabba23aa1032d",
         "dest": ".pub-cache/hosted-hashes/pub.dev",
-        "dest-filename": "media_kit_libs_macos_audio-1.1.4.sha256"
+        "dest-filename": "media_kit_libs_macos_video-1.1.4.sha256"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://pub.dev/api/archives/media_kit_libs_windows_audio-1.0.9.tar.gz",
-        "sha256": "c2fd558cc87b9d89a801141fcdffe02e338a3b21a41a18fbd63d5b221a1b8e53",
+        "url": "https://pub.dev/api/archives/media_kit_libs_video-1.0.7.tar.gz",
+        "sha256": "2b235b5dac79c6020e01eef5022c6cc85fedc0df1738aadc6ea489daa12a92a9",
         "strip-components": 0,
-        "dest": ".pub-cache/hosted/pub.dev/media_kit_libs_windows_audio-1.0.9"
+        "dest": ".pub-cache/hosted/pub.dev/media_kit_libs_video-1.0.7"
     },
     {
         "type": "inline",
-        "contents": "c2fd558cc87b9d89a801141fcdffe02e338a3b21a41a18fbd63d5b221a1b8e53",
+        "contents": "2b235b5dac79c6020e01eef5022c6cc85fedc0df1738aadc6ea489daa12a92a9",
         "dest": ".pub-cache/hosted-hashes/pub.dev",
-        "dest-filename": "media_kit_libs_windows_audio-1.0.9.sha256"
+        "dest-filename": "media_kit_libs_video-1.0.7.sha256"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://pub.dev/api/archives/media_kit_libs_windows_video-1.0.11.tar.gz",
+        "sha256": "dff76da2778729ab650229e6b4ec6ec111eb5151431002cbd7ea304ff1f112ab",
+        "strip-components": 0,
+        "dest": ".pub-cache/hosted/pub.dev/media_kit_libs_windows_video-1.0.11"
+    },
+    {
+        "type": "inline",
+        "contents": "dff76da2778729ab650229e6b4ec6ec111eb5151431002cbd7ea304ff1f112ab",
+        "dest": ".pub-cache/hosted-hashes/pub.dev",
+        "dest-filename": "media_kit_libs_windows_video-1.0.11.sha256"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://pub.dev/api/archives/media_kit_video-2.0.1.tar.gz",
+        "sha256": "afaa509e7b7e0bf247557a3a740cde903a52c34ace9810f94500e127bd7b043d",
+        "strip-components": 0,
+        "dest": ".pub-cache/hosted/pub.dev/media_kit_video-2.0.1"
+    },
+    {
+        "type": "inline",
+        "contents": "afaa509e7b7e0bf247557a3a740cde903a52c34ace9810f94500e127bd7b043d",
+        "dest": ".pub-cache/hosted-hashes/pub.dev",
+        "dest-filename": "media_kit_video-2.0.1.sha256"
     },
     {
         "type": "archive",
@@ -5497,6 +5511,34 @@
         "contents": "dde988a450050093ad033d8db918f8f1491e8cf54d0ed397f3308ef86096a511",
         "dest": ".pub-cache/hosted-hashes/pub.dev",
         "dest-filename": "vodozemac-0.10.0.sha256"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://pub.dev/api/archives/wakelock_plus-1.8.2.tar.gz",
+        "sha256": "39a1d99085cf3190d41305bca05f0c0d77522f355f7f99bb648ee231192d9d68",
+        "strip-components": 0,
+        "dest": ".pub-cache/hosted/pub.dev/wakelock_plus-1.8.2"
+    },
+    {
+        "type": "inline",
+        "contents": "39a1d99085cf3190d41305bca05f0c0d77522f355f7f99bb648ee231192d9d68",
+        "dest": ".pub-cache/hosted-hashes/pub.dev",
+        "dest-filename": "wakelock_plus-1.8.2.sha256"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://pub.dev/api/archives/wakelock_plus_platform_interface-1.7.0.tar.gz",
+        "sha256": "764c25504562abc8ac3406f5d175f126b276e6ba916c7c2675690b73368ca384",
+        "strip-components": 0,
+        "dest": ".pub-cache/hosted/pub.dev/wakelock_plus_platform_interface-1.7.0"
+    },
+    {
+        "type": "inline",
+        "contents": "764c25504562abc8ac3406f5d175f126b276e6ba916c7c2675690b73368ca384",
+        "dest": ".pub-cache/hosted-hashes/pub.dev",
+        "dest-filename": "wakelock_plus_platform_interface-1.7.0.sha256"
     },
     {
         "type": "archive",
